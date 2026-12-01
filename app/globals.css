@@ -71,3 +71,128 @@
 @media(max-width:820px){.hub-shell{grid-template-columns:1fr}.hub-sidebar{position:fixed;left:-280px;width:258px;transition:left .22s;box-shadow:12px 0 40px #0008}.hub-sidebar.hub-sidebar-open{left:0}.hub-mobile-toggle{display:block;background:transparent;border:0;color:#70e2d0;font-size:18px;cursor:pointer}.hub-topbar{justify-content:flex-start;gap:14px;padding:0 5%}.hub-top-actions{margin-left:auto}.hub-top-actions button{margin-left:5px}.hub-content{padding:30px 5% 45px}.hub-library-layout{grid-template-columns:1fr}.hub-subject-picker{display:flex;overflow:auto;padding-bottom:5px}.hub-subject-picker button{min-width:155px}.hub-topic-layout{grid-template-columns:1fr}.hub-topic-list{border-right:0;border-bottom:1px solid #293b41;display:flex;overflow:auto;gap:5px}.hub-topic-list>span{display:none}.hub-topic-list button{min-width:150px;border:1px solid #293b41}.hub-lower-grid{grid-template-columns:1fr}.hub-footer{padding-left:5%;padding-right:5%}}
 @media(max-width:560px){.hub-topbar{height:57px}.hub-topbar>div:first-of-type{font-size:7px}.hub-top-actions{font-size:0}.hub-top-actions button{font-size:7px;padding:7px}.hub-content{padding-top:25px}.hub-welcome-row{display:block}.hub-welcome-row h1{font-size:37px}.hub-semester-chip{margin-top:18px}.hub-stats{grid-template-columns:1fr 1fr;gap:7px;margin:23px 0 30px}.hub-stats article{padding:13px;min-height:110px}.hub-stats article>b{font-size:25px}.hub-subject-grid{grid-template-columns:1fr 1fr;gap:7px}.hub-subject-card{padding:12px}.hub-subject-card h3{font-size:14px;min-height:34px}.hub-subject-card p{font-size:8px;line-height:1.5}.hub-card-bottom{font-size:6px}.hub-section-title h2{font-size:22px}.hub-section-title>button{font-size:7px}.hub-study-head{padding:16px}.hub-study-head h2{font-size:20px}.hub-study-head p{font-size:8px}.hub-save{font-size:7px;padding:7px}.hub-module-tabs{padding:0 10px}.hub-module-tabs button{padding:11px 8px;font-size:7px}.hub-note{padding:17px}.hub-note h2{font-size:22px}.hub-note-summary{font-size:10px}.hub-note li{font-size:9px}.hub-pyq-tools{flex-direction:column}.hub-pyq-tools select{width:100%}.hub-question-head{padding:12px;gap:10px}.hub-q-main b{font-size:10px}.hub-model-answer{padding:0 14px 15px}.hub-planner-grid{grid-template-columns:1fr}.hub-page-heading h1{font-size:39px}.hub-footer{flex-wrap:wrap;font-size:6px}.hub-footer span:last-child{width:100%;overflow-wrap:anywhere}}
 @media print{.hub-sidebar,.hub-topbar,.hub-footer,.hub-note-actions,.hub-topic-pager{display:none!important}.hub-shell{display:block;background:white;color:#111}.hub-main,.hub-content,.hub-study-area,.hub-note{background:white;color:#111;border:0}.hub-note-summary,.hub-note li,.hub-cases p{color:#222}.hub-statute,.hub-cases{break-inside:avoid}}
+
+
+/* Simple light theme */
+.hub-shell{background:#f7f8f7;color:#202b2a}
+.hub-sidebar{background:#fff;border-color:#e5e9e7;box-shadow:1px 0 8px #172b1908}
+.hub-brand{border-color:#e8ece9;color:#283633}
+.hub-brand-mark{border-color:#b9d5ca;color:#247b65}
+.hub-brand-mark span{color:#829d4b}
+.hub-side-label{color:#8b9993}
+.hub-nav button{color:#63716b}
+.hub-nav button>span{color:#478d78}
+.hub-nav button.active,.hub-nav button:hover{background:#edf5f1;color:#244d40}
+.hub-nav button i{color:#78944a}
+.hub-mini-subjects button{color:#66736d}
+.hub-mini-subjects button:hover,.hub-mini-subjects button.selected{background:#f0f5f2;color:#29483d}
+.hub-mini-subjects button small{color:#8a9991}
+.hub-sidebar-bottom{border-color:#e8ece9}
+.hub-avatar{background:#e5f1eb;color:#36745d}
+.hub-sidebar-bottom b{color:#34443d}
+.hub-sidebar-bottom small{color:#8a9991}
+.hub-sidebar-bottom>button{color:#478d78}
+.hub-topbar{background:#ffffffed;border-color:#e5e9e7}
+.hub-topbar>div:first-of-type{color:#87948e}
+.hub-topbar>div:first-of-type i{color:#c3cbc6}
+.hub-topbar>div:first-of-type b{color:#53625b}
+.hub-top-actions{color:#718078}
+.hub-live-dot{background:#7a9d4b;box-shadow:0 0 7px #7a9d4b55}
+.hub-top-actions button{border-color:#cbdcd3;color:#367c66}
+.hub-eyebrow,.hub-section-title>div>span,.hub-panel-head>span{color:#668641}
+.hub-welcome-row h1,.hub-page-heading h1{color:#26332f}
+.hub-welcome-row h1 em,.hub-page-heading h1 em{color:#39866f}
+.hub-welcome-row p,.hub-page-heading>p{color:#687770}
+.hub-semester-chip{border-color:#dce5df}
+.hub-semester-chip span,.hub-semester-chip small{color:#82918a}
+.hub-semester-chip b{color:#668641}
+.hub-stats article,.hub-subject-card,.hub-panel,.hub-question,.hub-quiz-card{background:#fff;border-color:#e3e9e5;color:#26332f;box-shadow:0 2px 9px #24382c08}
+.hub-stats article>span{color:#77867e}
+.hub-stats article>b{color:#26332f}
+.hub-stats article>b small{color:#39866f}
+.hub-stats article>small{color:#87958e}
+.hub-stat-line{background:#e8eeea}
+.hub-stat-line i{background:#579b80}
+.hub-section-title h2{color:#26332f}
+.hub-section-title>button{color:#39866f}
+.hub-subject-card{color:#26332f}
+.hub-subject-card:hover{border-color:#8ab9a5}
+.hub-subject-card-top{color:#84928b}
+.subject-number.mint{color:#39866f}.subject-number.gold{color:#a77b34}.subject-number.blue{color:#547db3}.subject-number.rose{color:#b66e7e}.subject-number.violet{color:#8270b0}.subject-number.slate{color:#71818a}
+.hub-subject-card h3{color:#2c3933}
+.hub-subject-card p{color:#7a8881}
+.hub-card-bottom{border-color:#e9eeeb;color:#839189}
+.hub-card-bottom b{color:#39866f}
+.hub-panel-head>b{color:#75847c;border-color:#e1e8e3}
+.hub-next-symbol{background:#edf5f1;color:#39866f}
+.hub-next-content small{color:#718d4d}
+.hub-next-content h3{color:#2c3933}
+.hub-next-content p,.hub-goal p{color:#74827b}
+.hub-next-content button,.hub-goal button{color:#39866f}
+.hub-goal p{color:#526159}
+.hub-subject-picker button{background:#fff;border-color:#e3e9e5;color:#66736d}
+.hub-subject-picker button.active{border-color:#a9cbb9;background:#eff6f2;color:#2d493d}
+.hub-subject-picker small{color:#85938c}
+.hub-subject-picker button>i{color:#39866f}
+.hub-study-area{background:#fff;border-color:#e2e9e4}
+.hub-study-head h2,.hub-note h2,.hub-note h3{color:#293630}
+.hub-study-head>div>span,.hub-note-meta,.hub-statute>span,.hub-cases>span{color:#6d8b4d}
+.hub-study-head p{color:#83918a}
+.hub-save{border-color:#d6e3db;color:#61746a}
+.hub-save.saved{color:#397c62;border-color:#8db9a2}
+.hub-module-tabs{border-color:#e8ede9}
+.hub-module-tabs button{color:#7c8982}
+.hub-module-tabs button.active{color:#39866f;border-color:#39866f}
+.hub-topic-list{border-color:#e8ede9}
+.hub-topic-list>span{color:#87948d}
+.hub-topic-list button{color:#65736c}
+.hub-topic-list button.active{background:#eff6f2;color:#2c4c3e}
+.hub-topic-list button>i{color:#39866f}
+.hub-topic-list button>b{color:#718d4d}
+.hub-note-summary{color:#5f6d65}
+.hub-note ul{color:#5e6c64}
+.hub-statute{background:#f0f6f2;border-color:#6ca68b}
+.hub-statute b{color:#354a3e}
+.hub-cases{background:#f8f6ef;border-color:#b69a5e}
+.hub-cases p{color:#667067}
+.hub-cases p b{color:#35443a}
+.hub-note-actions button,.hub-topic-pager button{border-color:#d6e2da;color:#5c7166}
+.hub-note-actions .hub-complete,.hub-complete{background:#39866f;border-color:#39866f;color:white}
+.hub-topic-pager{border-color:#e8ede9}
+.hub-pyq-tools input,.hub-pyq-tools select{background:#fff;border-color:#dce5df;color:#34443c}
+.hub-question-head{color:#2d3933}
+.hub-q-mark{background:#edf5f1;color:#39866f}
+.hub-q-mark small{color:#77978a}
+.hub-q-main small{color:#718d4d}
+.hub-question-head>i{color:#39866f}
+.hub-model-answer>span{color:#668641}
+.hub-model-answer p{color:#5f6e66}
+.hub-model-answer button{color:#39866f}
+.hub-source-note,.hub-empty{color:#7e8c84}
+.hub-quiz-top{color:#668641}
+.hub-quiz-top b{color:#87948d}
+.hub-quiz-progress{background:#e6ece8}
+.hub-quiz-progress i{background:#39866f}
+.hub-quiz-card h2{color:#293630}
+.hub-quiz-options button{background:#f8faf8;border-color:#e1e9e3;color:#526159}
+.hub-quiz-options button.chosen{border-color:#75a98f;background:#eff6f2}
+.hub-quiz-options button i{background:#e9f1ec;color:#39866f}
+.hub-quiz-explain{border-color:#c1a46b;background:#f8f4e9}
+.hub-quiz-explain.correct{border-color:#6ca68b;background:#eff6f2}
+.hub-quiz-explain b{color:#718d4d}
+.hub-quiz-explain p{color:#596960}
+.hub-quiz-result>span{color:#668641}
+.hub-quiz-result>b{color:#39866f}
+.hub-quiz-result h2{color:#293630}
+.hub-quiz-result p{color:#718078}
+.hub-plan-card>span{color:#668641}
+.hub-plan-card h2{color:#293630}
+.hub-plan-card h2 small{color:#39866f}
+.hub-plan-card input[type=range]{accent-color:#39866f}
+.hub-range-labels{color:#829089}
+.hub-plan-card p,.hub-plan-card>small{color:#718078}
+.hub-plan-card textarea{background:#fff;border-color:#dce5df;color:#34443c}
+.hub-plan-card>button{color:#39866f}
+.hub-footer{border-color:#e5eae6;color:#849189}
+@media(max-width:820px){.hub-sidebar{box-shadow:12px 0 40px #1d30201a}}
+@media print{.hub-shell{background:white;color:#111}}
